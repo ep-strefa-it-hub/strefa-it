@@ -1170,3 +1170,20 @@ nav .nav-container {
         overflow-wrap: anywhere;
     }
 }
+
+@media (max-width: 768px) {
+    #przyklad pre {
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-x: auto;
+        padding: 12px;
+    }
+
+    #przyklad pre,
+    #przyklad pre > code {
+        white-space: pre;
+        overflow-wrap: normal;
+        word-break: normal;
+        line-height: 1.45;
+    }
+}
