@@ -769,7 +769,566 @@ document.write("Suma: " + suma);</code></pre>
     </p>
 
 </section>
+<section class="js-zadania-dodatkowe" id="zadania-dodatkowe">
 
+    <h2>🧩 Zadania dodatkowe – klasa 4</h2>
+
+    <div class="js-zasady">
+        <strong>Cel:</strong> utrwalenie poznanych umiejętności
+        programowania w JavaScript poprzez tworzenie rozbudowanych
+        programów wykorzystujących pętle, instrukcje warunkowe,
+        operacje na liczbach oraz ciągach znaków.
+
+        <p><strong>Zasady wykonywania zadań:</strong></p>
+
+        <ul>
+            <li>Dane pobieraj od użytkownika za pomocą
+                <code>prompt()</code>.</li>
+            <li>W razie potrzeby dokonaj konwersji typów danych.</li>
+            <li>Dobieraj odpowiedni rodzaj pętli do rozwiązywanego
+                problemu.</li>
+            <li>Stosuj poznane operatory, metody oraz instrukcje
+                warunkowe.</li>
+            <li>W razie potrzeby wykorzystuj instrukcje
+                <code>break</code> i <code>continue</code>.</li>
+            <li>Wyniki wyświetlaj na stronie internetowej wraz
+                z odpowiednimi komunikatami.</li>
+            <li>Zadbaj o czytelność kodu i odpowiednie nazwy zmiennych.</li>
+            <li>Nie korzystaj z tablic ani własnych funkcji.</li>
+        </ul>
+    </div>
+
+    <h2 class="js-naglowek-rozszerzone">
+        🟣 Zadania rozszerzone
+    </h2>
+
+    <!-- ZADANIE 17 -->
+
+    <div class="js-zadanie js-rozszerzone">
+        <h3>Zadanie 17 – Analiza wyników sprawdzianu</h3>
+
+        <p>Napisz program analizujący wyniki sprawdzianu w klasie.</p>
+
+        <ol>
+            <li>Wczytaj liczbę uczniów piszących sprawdzian.
+                Przyjmij, że jest to dodatnia liczba całkowita.</li>
+
+            <li>Dla każdego ucznia wczytaj liczbę zdobytych
+                punktów z przedziału od 0 do 50.</li>
+
+            <li>Jeżeli podana liczba punktów jest nieprawidłowa,
+                ponów próbę jej wprowadzenia.</li>
+
+            <li>Dla każdego ucznia oblicz wynik procentowy
+                oraz wyświetl odpowiedni komunikat:
+                <ul>
+                    <li>poniżej 40% – „Niezaliczony”,</li>
+                    <li>od 40% do poniżej 80% – „Zaliczony”,</li>
+                    <li>od 80% – „Bardzo dobry wynik”.</li>
+                </ul>
+            </li>
+
+            <li>Po wprowadzeniu wszystkich wyników wyświetl:
+                <ul>
+                    <li>średnią liczbę punktów,</li>
+                    <li>średni wynik procentowy,</li>
+                    <li>najwyższy wynik punktowy,</li>
+                    <li>najniższy wynik punktowy,</li>
+                    <li>liczbę uczniów, którzy zaliczyli sprawdzian,</li>
+                    <li>liczbę uczniów, którzy nie zaliczyli sprawdzianu,</li>
+                    <li>procent uczniów, którzy zaliczyli sprawdzian.</li>
+                </ul>
+            </li>
+
+            <li>Za zaliczony uznaj każdy wynik wynoszący
+                co najmniej 40%.</li>
+
+            <li>Wyniki procentowe oraz średnie wyświetl
+                z dokładnością do dwóch miejsc po przecinku.</li>
+        </ol>
+
+        <div class="js-przyklad">
+            <strong>Przykładowe dane:</strong>
+            <p>
+                Liczba uczniów: 5<br>
+                Zdobyte punkty: 10, 20, 30, 40, 50
+            </p>
+
+            <strong>Przykładowe podsumowanie:</strong>
+            <p>
+                Średnia liczba punktów: 30.00<br>
+                Średni wynik procentowy: 60.00%<br>
+                Najwyższy wynik: 50 pkt<br>
+                Najniższy wynik: 10 pkt<br>
+                Liczba uczniów, którzy zaliczyli: 4<br>
+                Liczba uczniów, którzy nie zaliczyli: 1<br>
+                Procent zaliczeń: 80.00%
+            </p>
+        </div>
+    </div>
+
+
+    <!-- ZADANIE 18 -->
+
+    <div class="js-zadanie js-rozszerzone">
+        <h3>Zadanie 18 – Zakupy w sklepie internetowym</h3>
+
+        <p>Napisz program symulujący składanie zamówienia
+            w sklepie internetowym.</p>
+
+        <ol>
+            <li>Wczytuj kolejno:
+                <ul>
+                    <li>nazwę produktu,</li>
+                    <li>cenę jednostkową produktu,</li>
+                    <li>liczbę zamawianych sztuk.</li>
+                </ul>
+            </li>
+
+            <li>Zakończ wprowadzanie produktów po wpisaniu
+                słowa <code>KONIEC</code> zamiast nazwy produktu,
+                niezależnie od wielkości liter.</li>
+
+            <li>Jeżeli cena jest mniejsza lub równa 0 albo liczba
+                sztuk nie jest dodatnią liczbą całkowitą,
+                wyświetl komunikat o błędzie i pomiń produkt.</li>
+
+            <li>Dla każdego poprawnie wprowadzonego produktu
+                wyświetl jego nazwę wielkimi literami
+                oraz wartość zakupionych sztuk.</li>
+
+            <li>Po zakończeniu wprowadzania danych ustal
+                wysokość rabatu od wartości całego zamówienia:
+                <ul>
+                    <li>poniżej 200 zł – brak rabatu,</li>
+                    <li>od 200 zł do poniżej 500 zł – rabat 5%,</li>
+                    <li>od 500 zł do poniżej 1000 zł – rabat 10%,</li>
+                    <li>od 1000 zł – rabat 15%.</li>
+                </ul>
+            </li>
+
+            <li>Jeżeli wartość niepustego zamówienia po rabacie
+                jest mniejsza niż 300 zł, dolicz 15 zł za dostawę.
+                W przeciwnym przypadku koszt dostawy wynosi 0 zł.</li>
+
+            <li>Wyświetl podsumowanie zamówienia:
+                <ul>
+                    <li>liczbę poprawnie wprowadzonych pozycji,</li>
+                    <li>łączną liczbę zamówionych sztuk,</li>
+                    <li>wartość zamówienia przed rabatem,</li>
+                    <li>wysokość rabatu w procentach,</li>
+                    <li>kwotę rabatu,</li>
+                    <li>koszt dostawy,</li>
+                    <li>ostateczną kwotę do zapłaty.</li>
+                </ul>
+            </li>
+
+            <li>Wszystkie kwoty wyświetl z dokładnością
+                do dwóch miejsc po przecinku.</li>
+        </ol>
+
+        <div class="js-przyklad">
+            <strong>Przykładowy wynik:</strong>
+            <p>
+                KLAWIATURA – 150.00 zł<br>
+                MYSZ – 80.00 zł<br>
+                SŁUCHAWKI – 200.00 zł<br><br>
+
+                Liczba pozycji: 3<br>
+                Liczba sztuk: 3<br>
+                Wartość zamówienia: 430.00 zł<br>
+                Rabat: 5%<br>
+                Kwota rabatu: 21.50 zł<br>
+                Dostawa: 0.00 zł<br>
+                <strong>Do zapłaty: 408.50 zł</strong>
+            </p>
+        </div>
+    </div>
+
+
+    <!-- ZADANIE 19 -->
+
+    <div class="js-zadanie js-rozszerzone">
+        <h3>Zadanie 19 – Analizator tekstu</h3>
+
+        <p>Napisz program analizujący tekst wprowadzony
+            przez użytkownika.</p>
+
+        <ol>
+            <li>Wczytaj dowolny niepusty tekst.</li>
+
+            <li>Wyświetl jego długość oraz tekst zapisany
+                wielkimi i małymi literami.</li>
+
+            <li>Przeanalizuj kolejno każdy znak tekstu
+                i policz:
+                <ul>
+                    <li>wielkie litery,</li>
+                    <li>małe litery,</li>
+                    <li>cyfry,</li>
+                    <li>spacje,</li>
+                    <li>pozostałe znaki.</li>
+                </ul>
+            </li>
+
+            <li>Policz liczbę samogłosek, niezależnie
+                od wielkości liter. Uwzględnij następujące
+                znaki: a, ą, e, ę, i, o, ó, u, y.</li>
+
+            <li>Utwórz i wyświetl tekst bez spacji.</li>
+
+            <li>Utwórz i wyświetl tekst zapisany od końca.</li>
+
+            <li>Sprawdź, czy wprowadzony tekst jest
+                palindromem, czyli czytany od lewej
+                i od prawej strony ma taką samą postać.</li>
+
+            <li>Podczas sprawdzania palindromu pomiń spacje
+                oraz wielkość liter, ale uwzględnij
+                pozostałe znaki.</li>
+
+            <li>Wyświetl wszystkie wyniki wraz
+                z odpowiednimi komunikatami.</li>
+        </ol>
+
+        <div class="js-przyklad">
+            <strong>Przykładowe dane:</strong>
+            <p>Kobyła ma mały bok</p>
+
+            <strong>Przykładowe wyniki:</strong>
+            <p>
+                Liczba znaków: 18<br>
+                Wielkie litery: 1<br>
+                Małe litery: 14<br>
+                Cyfry: 0<br>
+                Spacje: 3<br>
+                Pozostałe znaki: 0<br>
+                Samogłoski: 6<br>
+                Tekst bez spacji: Kobyłamamałybok<br>
+                Tekst od końca: kob yłam am ałyboK<br>
+                Czy tekst jest palindromem: TAK
+            </p>
+        </div>
+
+        <div class="js-przyklad">
+            <strong>Wskazówka:</strong>
+            Wykorzystaj pętlę do odczytywania kolejnych
+            znaków tekstu. Pamiętaj, że indeks pierwszego
+            znaku wynosi 0.
+        </div>
+    </div>
+
+
+    <!-- ZADANIE 20 -->
+
+    <div class="js-zadanie js-rozszerzone">
+        <h3>Zadanie 20 – Gra w odgadywanie liczby</h3>
+
+        <p>Napisz program umożliwiający użytkownikowi
+            odgadywanie wylosowanej przez komputer liczby.</p>
+
+        <ol>
+            <li>Wczytaj niepuste imię gracza i zapisz je
+                w taki sposób, aby pierwsza litera była
+                wielka, a pozostałe małe.</li>
+
+            <li>Wylosuj liczbę całkowitą z przedziału
+                od 1 do 100.</li>
+
+            <li>Przyznaj graczowi maksymalnie 7 prób
+                odgadnięcia liczby.</li>
+
+            <li>Po każdej poprawnie wprowadzonej liczbie
+                wyświetl odpowiedni komunikat:
+                <ul>
+                    <li>„Podana liczba jest za mała”,</li>
+                    <li>„Podana liczba jest za duża”,</li>
+                    <li>„Brawo! Odgadnięto liczbę!”.</li>
+                </ul>
+            </li>
+
+            <li>Jeżeli użytkownik poda wartość, która nie jest
+                liczbą całkowitą z przedziału od 1 do 100,
+                wyświetl komunikat o błędzie i nie zaliczaj
+                jej jako wykorzystanej próby.</li>
+
+            <li>Zakończ grę natychmiast po odgadnięciu
+                liczby lub wykorzystaniu wszystkich prób.</li>
+
+            <li>Przyznaj graczowi punkty według
+                następujących zasad:</li>
+        </ol>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Liczba wykorzystanych prób</th>
+                    <th>Zdobyte punkty</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1–3 (odgadnięto liczbę)</td>
+                    <td>100 pkt</td>
+                </tr>
+                <tr>
+                    <td>4–5 (odgadnięto liczbę)</td>
+                    <td>70 pkt</td>
+                </tr>
+                <tr>
+                    <td>6–7 (odgadnięto liczbę)</td>
+                    <td>40 pkt</td>
+                </tr>
+                <tr>
+                    <td>Nie odgadnięto liczby</td>
+                    <td>0 pkt</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <ol start="8">
+            <li>Wyświetl podsumowanie gry:
+                <ul>
+                    <li>imię gracza,</li>
+                    <li>wylosowaną liczbę,</li>
+                    <li>liczbę wykorzystanych prób,</li>
+                    <li>liczbę zdobytych punktów,</li>
+                    <li>informację o wygranej lub przegranej.</li>
+                </ul>
+            </li>
+        </ol>
+
+        <div class="js-przyklad">
+            <strong>Przykładowy wynik:</strong>
+            <p>
+                Gracz: Adam<br>
+                Wylosowana liczba: 42<br>
+                Liczba wykorzystanych prób: 4<br>
+                Zdobyte punkty: 70<br>
+                <strong>Brawo! Odgadnięto liczbę!</strong>
+            </p>
+        </div>
+    </div>
+
+
+    <!-- ZADANIE 21 -->
+
+    <div class="js-zadanie js-rozszerzone">
+        <h3>Zadanie 21 – Symulator oszczędzania</h3>
+
+        <p>Napisz program symulujący oszczędzanie
+            pieniędzy na wybrany cel.</p>
+
+        <ol>
+            <li>Wczytaj:
+                <ul>
+                    <li>nazwę celu oszczędzania,</li>
+                    <li>kwotę początkową,</li>
+                    <li>docelową kwotę oszczędności,</li>
+                    <li>wysokość miesięcznej wpłaty,</li>
+                    <li>miesięczne oprocentowanie wyrażone
+                        w procentach.</li>
+                </ul>
+            </li>
+
+            <li>Symuluj kolejne miesiące oszczędzania aż
+                do osiągnięcia lub przekroczenia
+                docelowej kwoty.</li>
+
+            <li>W każdym miesiącu wykonaj następujące
+                operacje:
+                <ul>
+                    <li>dodaj miesięczną wpłatę
+                        do zgromadzonej kwoty,</li>
+                    <li>oblicz odsetki od aktualnego salda,</li>
+                    <li>dodaj odsetki do zgromadzonej kwoty.</li>
+                </ul>
+            </li>
+
+            <li>Po każdym miesiącu wyświetl:
+                <ul>
+                    <li>numer miesiąca,</li>
+                    <li>wysokość naliczonych odsetek,</li>
+                    <li>aktualny stan oszczędności.</li>
+                </ul>
+            </li>
+
+            <li>Po zakończeniu symulacji wyświetl:
+                <ul>
+                    <li>nazwę celu zapisaną wielkimi literami,</li>
+                    <li>liczbę miesięcy oszczędzania,</li>
+                    <li>łączną wartość miesięcznych wpłat,</li>
+                    <li>łączną wartość uzyskanych odsetek,</li>
+                    <li>końcowy stan oszczędności,</li>
+                    <li>kwotę przekraczającą założony cel.</li>
+                </ul>
+            </li>
+
+            <li>Jeżeli kwota początkowa jest już wystarczająca,
+                wyświetl komunikat „Cel został już osiągnięty”.</li>
+
+            <li>Wszystkie kwoty wyświetl z dokładnością
+                do dwóch miejsc po przecinku.</li>
+        </ol>
+
+        <div class="js-przyklad">
+            <strong>Założenia:</strong>
+            Kwota początkowa i oprocentowanie są nieujemne,
+            a kwota docelowa i miesięczna wpłata są dodatnie.
+        </div>
+
+        <div class="js-przyklad">
+            <strong>Przykładowe dane:</strong>
+            <p>
+                Cel: laptop<br>
+                Kwota początkowa: 1000 zł<br>
+                Kwota docelowa: 2500 zł<br>
+                Miesięczna wpłata: 500 zł<br>
+                Miesięczne oprocentowanie: 1%
+            </p>
+
+            <strong>Przykładowy przebieg oszczędzania:</strong>
+            <p>
+                Miesiąc 1: 1515.00 zł<br>
+                Miesiąc 2: 2035.15 zł<br>
+                Miesiąc 3: 2560.50 zł<br><br>
+
+                Cel: LAPTOP<br>
+                Liczba miesięcy: 3<br>
+                Łączna wartość wpłat: 1500.00 zł<br>
+                Uzyskane odsetki: 60.50 zł<br>
+                Stan oszczędności: 2560.50 zł<br>
+                Nadwyżka: 60.50 zł
+            </p>
+        </div>
+    </div>
+
+
+    <!-- ZADANIE 22 -->
+
+    <div class="js-zadanie js-rozszerzone">
+        <h3>Zadanie 22 – System rezerwacji miejsc w kinie</h3>
+
+        <p>Napisz program generujący plan sali kinowej
+            i obliczający wartość zarezerwowanych miejsc.</p>
+
+        <ol>
+            <li>Wczytaj liczbę rzędów oraz liczbę miejsc
+                w każdym rzędzie.</li>
+
+            <li>Wczytaj podstawową cenę biletu.</li>
+
+            <li>Za pomocą pętli zagnieżdżonych wygeneruj
+                plan sali kinowej.</li>
+
+            <li>Każde miejsce oznacz numerem rzędu
+                i numerem miejsca, np. <code>R2-M3</code>.</li>
+
+            <li>Dla każdego miejsca wylosuj jego status:
+                <ul>
+                    <li>0 – miejsce wolne,</li>
+                    <li>1 – miejsce zarezerwowane.</li>
+                </ul>
+            </li>
+
+            <li>Ustal ceny biletów według
+                następujących zasad:
+                <ul>
+                    <li>pierwszy rząd – cena podstawowa
+                        pomniejszona o 20%,</li>
+                    <li>ostatni rząd – cena podstawowa
+                        powiększona o 30%,</li>
+                    <li>pozostałe rzędy – cena podstawowa.</li>
+                </ul>
+            </li>
+
+            <li>Wyświetl plan sali, oznaczając:
+                <ul>
+                    <li>miejsca wolne kolorem zielonym,</li>
+                    <li>miejsca zarezerwowane kolorem czerwonym.</li>
+                </ul>
+                Każdy rząd wyświetl w osobnej linii.
+            </li>
+
+            <li>Po wygenerowaniu planu wyświetl:
+                <ul>
+                    <li>całkowitą liczbę miejsc,</li>
+                    <li>liczbę wolnych miejsc,</li>
+                    <li>liczbę zarezerwowanych miejsc,</li>
+                    <li>procent zajętych miejsc,</li>
+                    <li>łączną wartość zarezerwowanych biletów.</li>
+                </ul>
+            </li>
+
+            <li>Jeżeli zajętych jest co najmniej 80% miejsc,
+                wyświetl komunikat
+                „Duże zainteresowanie seansem”.</li>
+
+            <li>Kwoty oraz wynik procentowy wyświetl
+                z dokładnością do dwóch miejsc po przecinku.</li>
+        </ol>
+
+        <div class="js-przyklad">
+            <strong>Założenia:</strong>
+            Sala ma przynajmniej dwa rzędy i co najmniej
+            jedno miejsce w każdym rzędzie.
+            Liczby rzędów i miejsc są całkowite.
+            Cena podstawowa biletu jest dodatnia.
+        </div>
+
+        <div class="js-przyklad">
+            <strong>Przykładowy plan sali:</strong>
+
+            <p>
+                <strong>EKRAN</strong>
+            </p>
+
+            <p style="line-height: 2.2;">
+                <span style="color: green;">R1-M1</span>
+                <span style="color: red;">R1-M2</span>
+                <span style="color: green;">R1-M3</span>
+                <span style="color: red;">R1-M4</span>
+                <span style="color: green;">R1-M5</span>
+                <br>
+
+                <span style="color: red;">R2-M1</span>
+                <span style="color: red;">R2-M2</span>
+                <span style="color: green;">R2-M3</span>
+                <span style="color: green;">R2-M4</span>
+                <span style="color: red;">R2-M5</span>
+                <br>
+
+                <span style="color: green;">R3-M1</span>
+                <span style="color: red;">R3-M2</span>
+                <span style="color: red;">R3-M3</span>
+                <span style="color: red;">R3-M4</span>
+                <span style="color: green;">R3-M5</span>
+                <br>
+
+                <span style="color: red;">R4-M1</span>
+                <span style="color: green;">R4-M2</span>
+                <span style="color: red;">R4-M3</span>
+                <span style="color: green;">R4-M4</span>
+                <span style="color: red;">R4-M5</span>
+            </p>
+
+            <p>
+                <span style="color: green;">■ Miejsce wolne</span><br>
+                <span style="color: red;">■ Miejsce zarezerwowane</span>
+            </p>
+
+            <p>
+                Liczba miejsc: 20<br>
+                Liczba wolnych miejsc: 9<br>
+                Liczba zarezerwowanych miejsc: 11<br>
+                Zajętość sali: 55.00%<br>
+                Cena podstawowa biletu: 30.00 zł<br>
+                Łączna wartość rezerwacji: 345.00 zł
+            </p>
+        </div>
+    </div>
+
+</section>
 
         <section id="sprawdz" class="check">
 
