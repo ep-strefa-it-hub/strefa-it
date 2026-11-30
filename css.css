@@ -1129,4 +1129,44 @@ nav .nav-container {
     border-radius: 6px;
     margin-top: 15px;
 }
+/* Lekcje na telefonach i małych tabletach */
+@media (max-width: 768px) {
 
+    .layout > main {
+        min-width: 0;
+    }
+
+    /* Przykłady kodu – zachowaj wcięcia i zawijaj długie linie */
+    .layout main pre {
+        box-sizing: border-box;
+        max-width: 100%;
+        padding: 12px;
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .layout main pre,
+    .layout main pre > code {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
+
+    /* Porównanie ścieżek – obie kolumny mieszczą się w ramce */
+    #sciezki table {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    #sciezki th,
+    #sciezki td {
+        padding: 8px;
+        vertical-align: top;
+    }
+
+    #sciezki th,
+    #sciezki td,
+    #sciezki td code {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+}
