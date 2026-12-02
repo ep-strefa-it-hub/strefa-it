@@ -97,7 +97,8 @@ if (menu && numerLekcji !== -1) {
     }
 
     // Przejście do zadań
-    let zadania = document.getElementById("zadania");
+let zadania = document.getElementById("zadania") ||
+             document.getElementById("cwiczenia");
 
     if (zadania) {
         dodajLink("#" + zadania.id, "Zadania ↓");
