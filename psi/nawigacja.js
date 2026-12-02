@@ -64,21 +64,31 @@ const lekcje = [
 ];
 
 // Ustalenie folderu aktualnej lekcji
+// Ustalenie folderu aktualnej lekcji
 const sciezka = window.location.pathname.split("/").filter(Boolean);
 const pozycjaPSI = sciezka.lastIndexOf("psi");
 const aktualnyFolder = sciezka[pozycjaPSI + 1];
 
 const numerLekcji = lekcje.indexOf(aktualnyFolder);
-const menu = document.querySelector("nav .nav-container");
+const nav = document.querySelector("body > nav");
 
-function dodajLink(adres, tekst) {
-    const link = document.createElement("a");
-    link.href = adres;
-    link.textContent = tekst;
-    menu.appendChild(link);
-}
+if (nav && numerLekcji !== -1) {
 
-if (menu && numerLekcji !== -1) {
+    // Utworzenie jednolitego menu
+    nav.innerHTML = '<div class="nav-container"></div>';
+
+    const menu = nav.querySelector(".nav-container");
+
+    function dodajLink(adres, tekst) {
+        const link = document.createElement("a");
+        link.href = adres;
+        link.textContent = tekst;
+        menu.appendChild(link);
+    }
+
+    // Podstawowe odnośniki
+    dodajLink("../index.html", "← Powrót do PSI");
+    dodajLink("../../index.html", "⌂ Strona główna");
 
     // Poprzednia lekcja
     if (numerLekcji > 0) {
@@ -96,9 +106,9 @@ if (menu && numerLekcji !== -1) {
         );
     }
 
-    // Przejście do zadań
-let zadania = document.getElementById("zadania") ||
-             document.getElementById("cwiczenia");
+    // Przejście do zadań lub ćwiczeń
+    let zadania = document.getElementById("zadania") ||
+                 document.getElementById("cwiczenia");
 
     if (zadania) {
         dodajLink("#" + zadania.id, "Zadania ↓");
